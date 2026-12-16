@@ -32,9 +32,6 @@
     "ext-openssl": "*",
     "league/html-to-markdown": "^5.2"
   },
-  "suggest": {
-    "aws/aws-sdk-php": "Requis uniquement pour le connecteur AWS (ou via `composer install-aws`)"
-  },
   "extra": {
     "branch-alias": {
       "dev-main": "1.0.x-dev"
