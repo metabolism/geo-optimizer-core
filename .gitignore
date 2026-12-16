@@ -1,0 +1,5 @@
+/vendor/
+/composer.lock
+/lib/aws/vendor/
+/lib/aws/composer.lock
+.idea
